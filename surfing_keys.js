@@ -30,17 +30,17 @@ api.mapkey('<ctrl-y>', 'Show me the money', function() {
 
 // settings.repeatThreshold = 2
 
-api.unmap("[[", /youtube.com|vk.com|vkvideo.ru|rutube.ru/);
-api.unmap("]]", /youtube.com|vk.com|vkvideo.ru|rutube.ru/);
+api.unmap("[[", /youtube.com|vk.com|vk.ru|vkvideo.ru|rutube.ru/);
+api.unmap("]]", /youtube.com|vk.com|vk.ru|vkvideo.ru|rutube.ru/);
 api.unmap("c", /youtube.com|vk.com/);
 api.unmap("E", /github.com/);
 api.map("e", "f")
 api.map("gm", "gp")
-api.unmap("f", /youtube.com|vk.com|vkvideo.ru|rutube.ru|kinogo.media/);
+api.unmap("f", /youtube.com|vk.com|vk.ru|vkvideo.ru|rutube.ru|kinogo.media/);
 // api.unmap("f", /rutube.ru/);
 api.unmap("t", /rutube.ru/);
 api.unmap("1", /youtube.com/);
-api.unmap("m", /youtube.com|vk.com|vkvideo.ru|rutube.ru|kinogo.media/);
+api.unmap("m", /youtube.com|vk.com|vk.ru|vkvideo.ru|rutube.ru|kinogo.media/);
 api.unmap('<Ctrl-h>');
 api.unmap('<Ctrl-a>');
 api.unmap('P');
@@ -411,7 +411,7 @@ if (window.location.hostname === 'app.dupdub.com') {
 
 // --- VK mapping
 api.mapkey('p', 'VK. repeat audio', function() {
-    if (window.location.hostname === "vk.com") {
+    if (window.location.hostname === "vk.ru" || window.location.hostname === "vk.com") {
         var repeat_icon = document.querySelector('[class*=vkuiIcon--repeat_]');
         if (repeat_icon) {
             repeat_icon.parentElement.click();
@@ -422,7 +422,7 @@ api.mapkey('p', 'VK. repeat audio', function() {
 });
 
 api.mapkey('aa', 'VK. sdd audiotrack to list', function() {
-    if (window.location.hostname === "vk.com") {
+    if (window.location.hostname === "vk.ru" || window.location.hostname === "vk.com") {
         var add_icon = document.querySelector('.vkuiIcon--add_24');
         if (add_icon) {
             add_icon.parentElement.click();
